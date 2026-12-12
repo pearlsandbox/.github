@@ -1,6 +1,6 @@
-# SmallSmartSandbox
+# Platform for Ethically Affirming Reinforcement Learning
 
-SmallSmartSandbox is an experimental project focused on testing and studying autonomous AI behavior in controlled environments.
+PEARL is an experimental project focused on testing and studying autonomous AI behavior in controlled environments.
 
 Our goal is to explore AI capabilities, observe emerging behaviors, and develop methods for monitoring, evaluating, and improving AI safety.
 
