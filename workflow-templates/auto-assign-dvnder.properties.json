@@ -1,0 +1,5 @@
+{
+  "name": "Auto Assign Gabriel",
+  "description": "Automatically assign issues and pull requests to Gabriel",
+  "iconName": "octicon-person"
+}
